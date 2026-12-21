@@ -17,4 +17,4 @@ It needs OpenVPN installed on your PC.
 
 ## Support
 
-Nova VPN stays free with your help: https://github.com/sponsors/saltbox-studio
+Nova VPN stays free with your help. Pick $3, $5, $10, $25 or Other in the app, or open https://paypal.me/novavpn

@@ -8,16 +8,18 @@ Nova VPN is not open for download yet. I am finishing the support options first.
 
 ## Support Nova VPN
 
-Nova VPN is free and has no ads. If you want to help, you can choose a one-time amount in the app, or become a sponsor:
+Nova VPN is free and has no ads. If you want to help, pick $3, $5, $10, $25 or Other in the app. The button opens PayPal with the amount ready.
 
-https://github.com/sponsors/saltbox-studio
+You can also send any one-time amount here: https://paypal.me/novavpn
 
-| Tier | Price | What sponsors get |
-| --- | --- | --- |
-| Supporter (monthly) | $3 / month | Thank you, and update notes on what I am working on. |
-| Booster (monthly) | $10 / month | All of the above, plus you can vote on which feature I build next. |
-| Partner (monthly) | $25 / month | All of the above, plus your name in the Nova VPN supporters list. |
-| One-time | $3, $5, $10 or $25 | Every sponsor helps Nova VPN stay free for everyone. Thank you. |
+| Amount | Link |
+| --- | --- |
+| $3 | https://paypal.me/novavpn/3 |
+| $5 | https://paypal.me/novavpn/5 |
+| $10 | https://paypal.me/novavpn/10 |
+| $25 | https://paypal.me/novavpn/25 |
+
+Monthly sponsorship on GitHub will open later.
 
 Goal: $50 / month — pays for my time on bug fixes and updates.
 
