@@ -4,7 +4,9 @@ Free VPN app for Windows with no account and no ads. A phone version is on the w
 
 ## Download
 
-Nova VPN is not open for download yet. I am finishing the support options first. Check back soon.
+[Download NovaVPN-windows.zip](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip), unzip it, then run `VPN.exe`.
+
+It needs OpenVPN installed on your PC.
 
 ## Support Nova VPN
 
