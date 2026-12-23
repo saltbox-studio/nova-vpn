@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova VPN - 100% free. No account. No signup. No limits.</title>
+<meta name="description" content="Nova VPN for Windows. 100% free. No account. No signup. No limits. Download free, or support the maker on PayPal.">
+<meta name="theme-color" content="#070a1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a1a'/%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23070a1a'%3EN%3C/text%3E%3C/svg%3E">
+<style>
+  @font-face {
+    font-family: 'Nova Sans';
+    src: url('assets/NovaSans3-400.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Nova Sans';
+    src: url('assets/NovaSans3-600.ttf') format('truetype');
+    font-weight: 600;
+    font-display: swap;
+  }
+  :root {
+    --bg: #060816;
+    --ink: #eef1ff;
+    --muted: #a3aed6;
+    --violet: #7c6cff;
+    --cyan: #27d7f0;
+    --emerald: #22d3a6;
+    --rose: #f472b6;
+    --gold: #f5c26b;
+    --card: rgba(20, 27, 56, 0.72);
+    --line: rgba(130, 150, 255, 0.18);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: 'Nova Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background:
+      radial-gradient(1100px 620px at 12% -8%, rgba(124, 108, 255, 0.38), transparent 60%),
+      radial-gradient(820px 520px at 96% 4%, rgba(39, 215, 240, 0.22), transparent 62%),
+      radial-gradient(760px 620px at 82% 88%, rgba(34, 211, 166, 0.16), transparent 60%),
+      radial-gradient(620px 520px at 10% 96%, rgba(244, 114, 182, 0.12), transparent 62%),
+      var(--bg);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+  .glow-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(124, 108, 255, 0.65), rgba(39, 215, 240, 0.65), transparent);
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+  .mark {
+    width: 42px; height: 42px; border-radius: 12px;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, #7c6cff, #3b82f6 55%, #27d7f0);
+    color: #060816; font-weight: 600; font-size: 22px;
+    box-shadow: 0 10px 30px rgba(124, 108, 255, 0.38);
+  }
+  .brand b { font-size: 18px; letter-spacing: 0.2px; }
+  .brand span { color: var(--muted); font-size: 12px; display: block; margin-top: -2px; }
+  .top-link {
+    color: var(--muted); text-decoration: none; font-size: 14px;
+    padding: 9px 16px; border-radius: 999px;
+    border: 1px solid var(--line); background: rgba(15, 21, 46, 0.55);
+    transition: color .2s, border-color .2s;
+  }
+  .top-link:hover { color: var(--ink); border-color: rgba(130, 150, 255, 0.45); }
+
+  main { padding: 28px 0 40px; }
+  .hero {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+    padding: 26px 0 36px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; color: #cfd7ff;
+    padding: 7px 14px; border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(16, 22, 50, 0.6);
+    margin-bottom: 22px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 12px var(--emerald); }
+  h1 {
+    margin: 0 0 20px;
+    font-size: clamp(38px, 6.2vw, 68px);
+    line-height: 1.04;
+    letter-spacing: -1.6px;
+    font-weight: 600;
+  }
+  h1 .grad {
+    background: linear-gradient(92deg, #c7bfff 0%, #8fd8ff 45%, #6ef0d0 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  h1 .line { display: block; }
+  .sub { color: var(--muted); font-size: clamp(16px, 1.8vw, 19px); max-width: 560px; margin: 0 0 30px; }
+
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    text-decoration: none; font-weight: 600; font-size: 16px;
+    padding: 15px 26px; border-radius: 14px;
+    transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary {
+    color: #050714;
+    background: linear-gradient(135deg, #9b8cff, #4cc9f0 55%, #34e0b4);
+    box-shadow: 0 16px 40px rgba(76, 201, 240, 0.32);
+  }
+  .btn-primary:hover { filter: brightness(1.06); box-shadow: 0 20px 48px rgba(76, 201, 240, 0.42); }
+  .btn-ghost {
+    color: var(--ink);
+    border: 1px solid rgba(130, 150, 255, 0.32);
+    background: rgba(17, 24, 52, 0.62);
+  }
+  .btn-ghost:hover { border-color: rgba(130, 150, 255, 0.6); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .small { color: var(--muted); font-size: 13px; margin-top: 14px; }
+
+  .tip {
+    margin-top: 26px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    max-width: 520px;
+  }
+  .tip .label { font-size: 13px; color: #c8d1f7; margin-bottom: 10px; }
+  .tip .label b { color: var(--gold); font-weight: 600; }
+  .amounts { display: flex; flex-wrap: wrap; gap: 9px; }
+  .chip {
+    text-decoration: none; color: #e9edff; font-weight: 600; font-size: 14px;
+    padding: 9px 15px; border-radius: 999px;
+    border: 1px solid rgba(130, 150, 255, 0.28);
+    background: linear-gradient(180deg, rgba(30, 40, 82, 0.85), rgba(18, 25, 54, 0.85));
+    transition: border-color .18s, transform .18s;
+  }
+  .chip:hover { border-color: rgba(245, 194, 107, 0.65); transform: translateY(-1px); }
+
+  .phone-shot { display: flex; justify-content: center; }
+  .shot-frame {
+    position: relative;
+    padding: 12px;
+    border-radius: 30px;
+    background: linear-gradient(160deg, rgba(124, 108, 255, 0.55), rgba(39, 215, 240, 0.28) 55%, rgba(34, 211, 166, 0.35));
+    box-shadow: 0 34px 80px rgba(4, 8, 26, 0.75), 0 0 80px rgba(124, 108, 255, 0.22);
+    max-width: 360px; width: 100%;
+  }
+  .shot-frame img {
+    display: block; width: 100%; height: auto; border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .coming {
+    display: flex; align-items: center; gap: 14px;
+    margin: 18px 0 0;
+    padding: 16px 20px;
+    border-radius: 18px;
+    border: 1px solid rgba(34, 211, 166, 0.32);
+    background: linear-gradient(120deg, rgba(34, 211, 166, 0.12), rgba(39, 215, 240, 0.07));
+    color: #d9fff4;
+    font-size: 16px;
+  }
+  .coming b { font-weight: 600; color: #7ff3d8; }
+  .coming .pill {
+    margin-left: auto; flex: none;
+    font-size: 12px; letter-spacing: 0.4px; text-transform: uppercase;
+    color: #06231c; font-weight: 600;
+    background: linear-gradient(135deg, #6ef0d0, #34d3b0);
+    padding: 6px 12px; border-radius: 999px;
+  }
+
+  section.block { padding: 34px 0 8px; }
+  .block h2 { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; letter-spacing: -0.6px; font-weight: 600; }
+  .block p.lead { color: var(--muted); margin: 0 0 24px; max-width: 620px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .step {
+    padding: 22px 20px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, rgba(22, 30, 62, 0.78), rgba(13, 19, 43, 0.78));
+  }
+  .step .num {
+    width: 34px; height: 34px; border-radius: 10px;
+    display: grid; place-items: center; font-weight: 600;
+    color: #050714; margin-bottom: 14px;
+    background: linear-gradient(135deg, #9b8cff, #4cc9f0);
+  }
+  .step h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
+  .step p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .step code {
+    color: #dfe5ff; background: rgba(124, 108, 255, 0.16);
+    padding: 1px 6px; border-radius: 6px; font-family: ui-monospace, Consolas, monospace; font-size: 13px;
+  }
+
+  footer {
+    margin-top: 44px; padding: 26px 0 36px;
+    border-top: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center;
+    color: var(--muted); font-size: 13.5px;
+  }
+  footer a { color: #cbd4ff; text-decoration: none; }
+  footer a:hover { color: #fff; }
+  footer .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+
+  @media (max-width: 880px) {
+    .hero { grid-template-columns: 1fr; gap: 34px; padding-top: 12px; }
+    .phone-shot { order: -1; }
+    .shot-frame { max-width: 280px; }
+    .steps { grid-template-columns: 1fr; }
+    .tip { max-width: none; }
+  }
+  @media (max-width: 560px) {
+    .wrap { width: min(1120px, 100% - 28px); }
+    header { padding: 16px 0; }
+    .top-link { font-size: 13px; padding: 8px 13px; }
+    .btn { flex: 1 1 100%; }
+    .cta-row { gap: 10px; }
+    .coming { flex-wrap: wrap; }
+    .coming .pill { margin-left: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn, .chip, .top-link { transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="glow-line"></div>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top">
+      <div class="mark">N</div>
+      <div><b>Nova VPN</b><span>Free &middot; Fast &middot; Worldwide</span></div>
+    </a>
+    <a class="top-link" href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <div class="badge"><span class="dot"></span> Free for Windows</div>
+        <h1>
+          <span class="line">Nova VPN.</span>
+          <span class="line grad">100% free.</span>
+          <span class="line">No account.</span>
+          <span class="line">No signup.</span>
+          <span class="line">No limits.</span>
+        </h1>
+        <p class="sub">A clean one-button VPN for Windows. Pick a country, click connect, you are set. Made by one indie developer.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-ghost" href="https://paypal.me/novavpn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9.2-8.4A5.4 5.4 0 0 1 12 6.5a5.4 5.4 0 0 1 9.2 6.1C19 16.6 12 21 12 21z"/></svg>
+            Support on PayPal
+          </a>
+        </div>
+        <div class="small">Windows 10 or 11 &middot; Needs OpenVPN (the app can install it for you)</div>
+
+        <div class="tip">
+          <div class="label"><b>Tip the maker</b> &nbsp;One-time, goes straight to PayPal. Pick an amount:</div>
+          <div class="amounts">
+            <a class="chip" href="https://paypal.me/novavpn/3" target="_blank" rel="noopener">$3</a>
+            <a class="chip" href="https://paypal.me/novavpn/5" target="_blank" rel="noopener">$5</a>
+            <a class="chip" href="https://paypal.me/novavpn/10" target="_blank" rel="noopener">$10</a>
+            <a class="chip" href="https://paypal.me/novavpn/25" target="_blank" rel="noopener">$25</a>
+            <a class="chip" href="https://paypal.me/novavpn" target="_blank" rel="noopener">Other</a>
+          </div>
+        </div>
+
+        <div class="coming">
+          <span><b>Android app coming soon.</b> Nova VPN for phones is in the works.</span>
+          <span class="pill">Soon</span>
+        </div>
+      </div>
+
+      <div class="phone-shot">
+        <div class="shot-frame">
+          <img src="assets/screenshot.png" width="550" height="796" alt="Nova VPN app window showing Not connected and the support buttons">
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="install">
+      <h2>How to install</h2>
+      <p class="lead">Three quick steps. No signup, no email, no card.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Download the zip</h3>
+          <p>Click <b>Download for Windows</b>. Save <code>NovaVPN-windows.zip</code> to your PC.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Unzip and run</h3>
+          <p>Unzip the file, then run <code>VPN.exe</code>. Click <b>Yes</b> on the Windows question.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Click connect</h3>
+          <p>Pick a country or keep the fastest. Click the big button. That is it.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Nova VPN is free and has no ads. Free volunteer servers &middot; Not for banking.</div>
+    <div class="foot-links">
+      <a href="https://github.com/saltbox-studio/nova-vpn/releases/latest" target="_blank" rel="noopener">All releases</a>
+      <a href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">Source code</a>
+      <a href="https://paypal.me/novavpn" target="_blank" rel="noopener">PayPal</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
