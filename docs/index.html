@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nova VPN - 100% free. No account. No signup. No limits.</title>
-<meta name="description" content="Nova VPN for Windows. 100% free. No account. No signup. No limits. Download free, or support the maker on PayPal.">
+<title>Nova VPN - 100% free. No account. No signup.</title>
+<meta name="description" content="Nova VPN for Windows. 100% free. No account. No signup. Download free, or support the maker on PayPal.">
 <meta name="theme-color" content="#070a1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a1a'/%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23070a1a'%3EN%3C/text%3E%3C/svg%3E">
 <style>
@@ -250,6 +250,17 @@
     padding: 6px 12px; border-radius: 999px;
   }
 
+  .limits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 900px; }
+  .limit {
+    min-width: 0;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, rgba(22, 30, 62, 0.7), rgba(13, 19, 43, 0.7));
+  }
+  .limit b { display: block; font-size: 15.5px; font-weight: 600; margin-bottom: 4px; }
+  .limit span { color: var(--muted); font-size: 14.5px; }
+
   footer {
     margin-top: 46px; padding: 26px 0 36px;
     border-top: 1px solid var(--line);
@@ -267,6 +278,7 @@
     .phone-shot { order: -1; }
     .shot-frame { max-width: 260px; }
     .steps { grid-template-columns: 1fr; }
+    .limits { grid-template-columns: minmax(0, 1fr); }
     .demos { grid-template-columns: minmax(0, 1fr); max-width: 420px; margin: 0 auto; }
   }
   @media (max-width: 560px) {
@@ -307,7 +319,6 @@
           <span class="line grad">100% free.</span>
           <span class="line">No account.</span>
           <span class="line">No signup.</span>
-          <span class="line">No limits.</span>
         </h1>
         <p class="what">A clean one-button VPN for Windows. Pick a country, click connect, you are set. Made by one indie studio.</p>
 
@@ -402,6 +413,37 @@
           <div class="num">3</div>
           <h3>Click connect</h3>
           <p>Pick a country or keep the fastest. Click the big button. That is it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="limits">
+      <h2>Limits</h2>
+      <p class="lead">Nova VPN is free, but it is not magic. Here is what it cannot do.</p>
+      <div class="limits">
+        <div class="limit">
+          <b>Free volunteer servers</b>
+          <span>Nova VPN uses free public servers from VPN Gate and VPNBook. Other people share them too.</span>
+        </div>
+        <div class="limit">
+          <b>Countries can change</b>
+          <span>The app shows only the servers that work right now. That is usually 11 to 13 countries. The list refreshes every 5 minutes.</span>
+        </div>
+        <div class="limit">
+          <b>Speed varies</b>
+          <span>Speed and ping depend on the server and how busy it is. The app puts the fastest first and hides dead servers, but speed can drop.</span>
+        </div>
+        <div class="limit">
+          <b>No streaming promise</b>
+          <span>While connected, the app has a Test streaming check. It does not guarantee that a site or streaming service will work.</span>
+        </div>
+        <div class="limit">
+          <b>Not for banking</b>
+          <span>Banks often block VPNs. The app says this on its footer too.</span>
+        </div>
+        <div class="limit">
+          <b>Needs Windows and OpenVPN</b>
+          <span>Windows 10 or 11, Administrator rights, and the free OpenVPN helper. The app can install OpenVPN for you.</span>
         </div>
       </div>
     </section>
