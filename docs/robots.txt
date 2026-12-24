@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saltbox-studio.github.io/nova-vpn/sitemap.xml

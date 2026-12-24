@@ -1,38 +1,42 @@
-# Nova VPN
+# Nova VPN - free VPN for Android and Windows. No signup, no account, open source.
 
-Free VPN app for Windows and Android with no account and no ads.
+**Website and downloads:** https://saltbox-studio.github.io/nova-vpn/
+**Support the project:** https://paypal.me/novavpn
 
-- Website: https://saltbox-studio.github.io/nova-vpn/
-- Source code: https://github.com/saltbox-studio/nova-vpn (GPLv2, ics-openvpn base)
+Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. There is no signup, no account, no login and no ads. It is a simple OpenVPN front end for free public [VPN Gate](https://www.vpngate.net/) and [VPNBook](https://www.vpnbook.com/) servers. It has limits (speed, server list and availability depend on those free public servers), and the app says so in its Limits screen.
 
-Nova VPN is 100% free. There is no signup, no account and no login. It is a simple OpenVPN front end for public VPN Gate and VPNBook servers, so it has limits (speed, server list and availability depend on those free public servers).
+<img src="https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png" width="300" alt="Nova VPN for Windows with the aurora night-sky look and the eclipse connect dial">
 
-## Download
+## Download (v1.0.2, Aurora look)
 
-### Android (APK)
+- **Android:** [NovaVPN-android-1.0.2.apk](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.2.apk) (37.8 MB, Android 7.0 or newer)
+- **Windows:** [NovaVPN-windows.zip](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip) (408 KB, unzip it and run `VPN.exe`; needs OpenVPN installed)
+- All releases: https://github.com/saltbox-studio/nova-vpn/releases
 
-[Download NovaVPN-android-1.0.1.apk](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.1.apk)
+### Android notes
 
-- One big CONNECT button. It picks the fastest working server and connects with one tap.
-- Tap CHANGE to see all free servers with ping and pick one. If a server fails, the app says why and tries the next server.
-- Works on Android 7.0 and newer (arm64-v8a and armeabi-v7a).
+- One tap on the big eclipse dial connects to the fastest working server.
+- The server picker has search, a flag for each country, the ping and a clear "Fastest" row at the top. If a server fails, the app says why and tries the next one by itself.
 - The APK is signed with a test key (`CN=Nova VPN Test`), so Android may show "unknown developer" and ask you to allow "install unknown apps" once. Tap Allow, then Install.
 
-### Windows
+### Windows notes
 
-[Download NovaVPN-windows.zip](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip), unzip it, then run `VPN.exe`.
-
-It needs OpenVPN installed on your PC.
+- Unzip the file, then run `VPN.exe`. Click Yes on the Windows question (Administrator rights).
+- It needs OpenVPN installed on your PC. The app can install it for you.
+- Demo videos: [tour](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-tour.mp4), [connect and cancel](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-connect.mp4), [support on PayPal](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-support-paypal.mp4)
 
 ## What is inside
 
-- Same free public server list on Windows and Android: VPN Gate and VPNBook.
-- No ads, no tracking, no login.
-- Donate buttons: $3, $5, $10, $25 or Other. They open PayPal with the amount ready.
+- **Aurora look:** a deep night sky with soft glowing ribbons and one big eclipse planet as the connect button.
+- **One big dial:** clear state text: Not connected, Connecting..., Connected, <country>. A droplet ring turns while connecting.
+- **Server picker:** search, flags, ping, and Fastest at the top. Same free public server list on Windows and Android: VPN Gate and VPNBook.
+- **No account:** no signup, no email, no ads, no tracking.
+- **Honest limits:** a Limits screen on both apps.
+- **Donate buttons:** $3, $5, $10, $25 or Other. They open PayPal with the amount ready.
 
 ## Limits
 
-Nothing is truly without limits. Free public VPN servers can be slow, busy or offline. Nova VPN does not run its own servers. It only connects you to the free public VPN Gate and VPNBook servers you select.
+Free public VPN servers can be slow, busy or offline. Nova VPN does not run its own servers. It only connects you to the free public VPN Gate and VPNBook servers you select. Do not use it for banking. Speed and availability change, and the country list changes with the servers that work right now.
 
 ## Support Nova VPN
 
@@ -47,15 +51,37 @@ You can also send any one-time amount here: https://paypal.me/novavpn
 | $10 | https://paypal.me/novavpn/10 |
 | $25 | https://paypal.me/novavpn/25 |
 
-Monthly sponsorship on GitHub will open later.
+Goal: $50 / month - pays for my time on bug fixes and updates.
 
-Goal: $50 / month — pays for my time on bug fixes and updates.
+## Questions (FAQ)
+
+**Is it really free?**
+Yes. Nova VPN is 100% free. There are no ads, no paid plans and no hidden fees. Tips are optional and help keep it free.
+
+**Do I need an account?**
+No. There is no account, no signup and no email. Download the app and tap the dial.
+
+**Is my data logged?**
+No. Nova VPN has no account and no analytics, and does not keep a log of what you do. It uses free volunteer servers, so do not use it for banking.
+
+**Which countries can I use?**
+The app shows the free volunteer servers that work right now, usually 11 to 13 countries. Pick a country, or keep the fastest one.
+
+**Why does Android warn about the APK?**
+The APK is signed with a test key (CN=Nova VPN Test), not a Play Store key. Allow "Install unknown apps" for your browser or file manager once, then install.
+
+**What is new in 1.0.2?**
+A new aurora look for both apps, a big eclipse connect dial, a server picker with search, flags and ping, and faster connect on Android. Same truth: free, no account, no signup, and honest limits.
 
 ## Community
 
 - Discussions: "Updates" (update notes) and "Feature votes" (polls). Bug reports and feedback are welcome.
+- Website: https://saltbox-studio.github.io/nova-vpn/
 
 ## Supporters
 
-Thank you to everyone who sponsors Nova VPN.
-Only public sponsors are listed here.
+Thank you to everyone who sponsors Nova VPN. Only public sponsors are listed here.
+
+## License
+
+GPLv2. Based on the open source ics-openvpn project.
