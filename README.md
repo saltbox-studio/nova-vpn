@@ -11,9 +11,10 @@ Nova VPN is 100% free. There is no signup, no account and no login. It is a simp
 
 ### Android (APK)
 
-[Download NovaVPN-android-1.0.0.apk](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.0.apk)
+[Download NovaVPN-android-1.0.1.apk](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.1.apk)
 
-- One big CONNECT button. Pick a country or server, see the ping, then connect.
+- One big CONNECT button. It picks the fastest working server and connects with one tap.
+- Tap CHANGE to see all free servers with ping and pick one. If a server fails, the app says why and tries the next server.
 - Works on Android 7.0 and newer (arm64-v8a and armeabi-v7a).
 - The APK is signed with a test key (`CN=Nova VPN Test`), so Android may show "unknown developer" and ask you to allow "install unknown apps" once. Tap Allow, then Install.
 
