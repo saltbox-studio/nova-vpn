@@ -2,11 +2,19 @@
 
 **Free, open source VPN for Windows and Android. No account. No signup. No ads.**
 
-[**Download for Android (APK)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.2.apk) · [**Download for Windows (ZIP)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip) · [Website](https://saltbox-studio.github.io/nova-vpn/) · [All releases](https://github.com/saltbox-studio/nova-vpn/releases)
+[**Download site**](https://saltbox-studio.github.io/nova-vpn/) · [**Windows release v1.0.2**](https://github.com/saltbox-studio/nova-vpn/releases/tag/v1.0.2) · [**Android APK**](https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk) · [**Video proof (Shorts)**](https://youtube.com/shorts/eu3Z2_UrjhA) · [**Donate**](https://paypal.me/novavpn)
 
 [![Watch the 30-second Nova VPN ad](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4)
 
-[**Watch the 30-second ad (MP4)**](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4) · [Vertical shorts for TikTok, YouTube Shorts and Instagram](https://github.com/saltbox-studio/nova-vpn/tree/main/docs/assets/videos/ads)
+[**Watch the 30-second ad (MP4)**](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4) · [**Media page: all 4 ads, captions and links**](https://saltbox-studio.github.io/nova-vpn/media.html) · [**Post pack in 19 languages**](docs/PUSH.md)
+
+### Shorts
+
+| Short 01 (20 s) | Short 02 (18 s) | Short 03 (22 s) |
+| --- | --- | --- |
+| [![Short 01: Your WiFi is not private](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01-poster.jpg)](https://youtube.com/shorts/eu3Z2_UrjhA) | [![Short 02: Free VPN. No signup. No email](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02-poster.jpg)](https://youtube.com/shorts/t3B_chGagNk) | [![Short 03: Windows and Android. Free. Open source](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03-poster.jpg)](https://youtube.com/shorts/Fhkf8KgYz5o) |
+
+Watch on YouTube Shorts: [Short 01](https://youtube.com/shorts/eu3Z2_UrjhA) · [Short 02](https://youtube.com/shorts/t3B_chGagNk) · [Short 03](https://youtube.com/shorts/Fhkf8KgYz5o). Direct MP4s: [01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4).
 
 <img src="https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png" width="300" alt="Nova VPN for Windows with the aurora night-sky look and the eclipse connect dial">
 
@@ -87,6 +95,9 @@ A new aurora look for both apps, a big eclipse connect dial, a server picker wit
 
 - Discussions: "Updates" (update notes) and "Feature votes" (polls). Bug reports and feedback are welcome.
 - Website: https://saltbox-studio.github.io/nova-vpn/
+- Media page: https://saltbox-studio.github.io/nova-vpn/media.html
+- Post pack (site texts, forum posts, 19 languages): [docs/PUSH.md](docs/PUSH.md)
+- Listed on [Open Source Alternative](https://opensourcealternative.dev/).
 
 ## Supporters
 

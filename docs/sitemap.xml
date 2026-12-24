@@ -14,4 +14,10 @@
       <image:title>Nova VPN demo tour</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://saltbox-studio.github.io/nova-vpn/media.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -170,6 +170,8 @@
   .demo .cap b { display: block; font-size: 16px; font-weight: 600; margin-bottom: 3px; }
   .demo .cap span { color: var(--muted); font-size: 13.5px; }
   .demo .cap em { color: #8fe9ff; font-style: normal; }
+  .demo .cap a.watch { display: inline-block; margin-top: 9px; color: #d9fffa; text-decoration: none; font-size: 13.5px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(45, 212, 191, .4); background: rgba(10, 18, 30, .55); }
+  .demo .cap a.watch:hover { border-color: var(--teal); color: #fff; }
   .ad-feature { margin-bottom: 18px; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(20, 27, 66, .84), rgba(10, 15, 42, .84)); overflow: hidden; }
   .ad-feature video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #06091a; object-fit: contain; }
   .ad-feature .cap { padding: 14px 18px 16px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; justify-content: space-between; }
@@ -246,7 +248,10 @@
       <div class="mark">N</div>
       <div><b>Nova VPN</b><span>Free &middot; Fast &middot; Worldwide</span></div>
     </a>
-    <a class="top-link" href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">GitHub</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+      <a class="top-link" href="media.html">Media kit</a>
+      <a class="top-link" href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </header>
 
   <main id="top">
@@ -349,6 +354,34 @@
             Your browser cannot play this video.
           </video>
           <div class="cap"><b>Support on PayPal</b><span>Tap $5: PayPal opens with the amount ready. <em>6 s</em></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="shorts">
+      <h2>Shorts</h2>
+      <p class="lead">Three 9:16 ads for YouTube Shorts, TikTok and Instagram. Watch them here, open them on YouTube Shorts, or get all four ads and captions on the <a href="media.html" style="color:#bfe9ff">media page</a>.</p>
+      <div class="demos">
+        <div class="demo">
+          <video controls playsinline preload="metadata" poster="assets/videos/ads/nova-ad-vertical-01-poster.jpg" width="1080" height="1920">
+            <source src="assets/videos/ads/nova-ad-vertical-01.mp4" type="video/mp4">
+            Your browser cannot play this video.
+          </video>
+          <div class="cap"><b>Short 01: Your WiFi is not private</b><span>Windows app. No account. No signup. <em>20 s</em></span><br><a class="watch" href="https://youtube.com/shorts/eu3Z2_UrjhA" target="_blank" rel="noopener">Open on YouTube Shorts</a></div>
+        </div>
+        <div class="demo">
+          <video controls playsinline preload="metadata" poster="assets/videos/ads/nova-ad-vertical-02-poster.jpg" width="1080" height="1920">
+            <source src="assets/videos/ads/nova-ad-vertical-02.mp4" type="video/mp4">
+            Your browser cannot play this video.
+          </video>
+          <div class="cap"><b>Short 02: Free VPN. No signup. No email</b><span>One tap connects to the fastest free server. <em>18 s</em></span><br><a class="watch" href="https://youtube.com/shorts/t3B_chGagNk" target="_blank" rel="noopener">Open on YouTube Shorts</a></div>
+        </div>
+        <div class="demo">
+          <video controls playsinline preload="metadata" poster="assets/videos/ads/nova-ad-vertical-03-poster.jpg" width="1080" height="1920">
+            <source src="assets/videos/ads/nova-ad-vertical-03.mp4" type="video/mp4">
+            Your browser cannot play this video.
+          </video>
+          <div class="cap"><b>Short 03: Windows and Android. Free. Open source</b><span>Download, tap the dial, connected. <em>22 s</em></span><br><a class="watch" href="https://youtube.com/shorts/Fhkf8KgYz5o" target="_blank" rel="noopener">Open on YouTube Shorts</a></div>
         </div>
       </div>
     </section>
@@ -498,6 +531,8 @@
       <div class="foot-links">
         <a href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">GitHub</a>
         <a href="https://github.com/saltbox-studio/nova-vpn/releases/latest" target="_blank" rel="noopener">Releases</a>
+        <a href="media.html">Media kit &amp; Shorts</a>
+        <a href="https://github.com/saltbox-studio/nova-vpn/blob/main/docs/PUSH.md" target="_blank" rel="noopener">Post pack</a>
         <a href="https://paypal.me/novavpn" target="_blank" rel="noopener">PayPal</a>
       </div>
     </div>
