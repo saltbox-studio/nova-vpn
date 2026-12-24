@@ -4,6 +4,10 @@
 
 [**Download for Android (APK)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.2.apk) · [**Download for Windows (ZIP)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip) · [Website](https://saltbox-studio.github.io/nova-vpn/) · [All releases](https://github.com/saltbox-studio/nova-vpn/releases)
 
+[![Watch the 30-second Nova VPN ad](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4)
+
+[**Watch the 30-second ad (MP4)**](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4) · [Vertical shorts for TikTok, YouTube Shorts and Instagram](https://github.com/saltbox-studio/nova-vpn/tree/main/docs/assets/videos/ads)
+
 <img src="https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png" width="300" alt="Nova VPN for Windows with the aurora night-sky look and the eclipse connect dial">
 
 Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. There is no signup, no account, no login and no ads. It is a simple OpenVPN front end for free public [VPN Gate](https://www.vpngate.net/) and [VPNBook](https://www.vpnbook.com/) servers.
@@ -29,6 +33,7 @@ Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. Th
 - Unzip the file, then run `VPN.exe`. Click Yes on the Windows question (Administrator rights).
 - It needs OpenVPN installed on your PC. The app can install it for you.
 - Demo videos: [tour](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-tour.mp4), [connect and cancel](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-connect.mp4), [support on PayPal](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-support-paypal.mp4)
+- Ad videos: [30-second landscape](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4), [vertical 01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [vertical 02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [vertical 03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4)
 
 ## What is inside
 

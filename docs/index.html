@@ -170,6 +170,12 @@
   .demo .cap b { display: block; font-size: 16px; font-weight: 600; margin-bottom: 3px; }
   .demo .cap span { color: var(--muted); font-size: 13.5px; }
   .demo .cap em { color: #8fe9ff; font-style: normal; }
+  .ad-feature { margin-bottom: 18px; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(20, 27, 66, .84), rgba(10, 15, 42, .84)); overflow: hidden; }
+  .ad-feature video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #06091a; object-fit: contain; }
+  .ad-feature .cap { padding: 14px 18px 16px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; justify-content: space-between; }
+  .ad-feature .cap b { font-size: 16px; font-weight: 600; }
+  .ad-feature .cap span { color: var(--muted); font-size: 13.5px; }
+  .ad-feature .cap em { color: #8fe9ff; font-style: normal; }
 
   .support-box { margin-top: 8px; padding: 22px; border-radius: 22px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(20, 27, 66, .84), rgba(10, 15, 42, .84)); }
   .support-box .donate-line { margin-top: 0; }
@@ -314,7 +320,14 @@
 
     <section class="block" id="demos">
       <h2>See it in action</h2>
-      <p class="lead">Three short clips of the real new app. Tap play.</p>
+      <p class="lead">A 30-second ad, then three short clips of the new look. Tap play.</p>
+      <div class="ad-feature">
+        <video controls playsinline preload="metadata" poster="assets/videos/ads/nova-ad-landscape-poster.jpg" width="1920" height="1080">
+          <source src="assets/videos/ads/nova-ad-landscape.mp4" type="video/mp4">
+          Your browser cannot play this video.
+        </video>
+        <div class="cap"><b>Nova VPN in 30 seconds</b><span>Free, open source VPN for Android and Windows. No account. No signup. Download links are on screen. <em>30 s</em></span></div>
+      </div>
       <div class="demos">
         <div class="demo">
           <video controls playsinline preload="metadata" poster="assets/videos/NovaVPN-demo-tour.jpg" width="576" height="876">
