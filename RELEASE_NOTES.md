@@ -1,35 +1,35 @@
-# Nova VPN v1.0.0
+# Nova VPN v1.0.2 - Aurora
 
-First public release of Nova VPN for **Android** and **Windows**.
+Released Dec 24, 2026
 
-## Downloads
+## New look (Windows and Android)
 
-| Platform | File | Size |
-| --- | --- | --- |
-| Android 7.0+ | `NovaVPN-android-1.0.0.apk` | 37.8 MB (39,629,297 bytes) |
-| Windows 10 / 11 | `NovaVPN-windows.zip` | 393 KB (402,532 bytes) |
+- Aurora night sky: deep indigo, violet and teal, with soft glowing light ribbons and small stars that drift slowly.
+- The connect button is now an eclipse planet inside a glowing connection ring. While it connects, a droplet ring turns with a moving glint.
+- Big, clear state text: "Not connected", "Connecting...", "Connected, <country>". The country and ping are large and easy to read.
+- Server picker with search, a flag for each country, the ping and a clear "Fastest" row at the top. Tap a row to pick it.
+- One tap on the dial connects to the fastest server. No choice needed. If a server fails, the app says why in plain words and tries the next one by itself.
+- Same features and same truth: 100% free, open source, no signup, no account. Donate buttons go to https://paypal.me/novavpn ($3, $5, $10, $25, Other). The Limits screen is still there.
 
-- **Android:** download the APK and open it on your phone. The APK is signed with a test key (`CN=Nova VPN Test`). Android may show an "unknown developer" warning. To allow it, turn on "Allow from this source" (or "Install unknown apps") for your browser or file manager, then install. On first connect, accept Android's VPN permission request.
-- **Windows:** download the zip, unzip it, then run `VPN.exe`. It needs OpenVPN installed on your PC (the app can install it for you).
+## Android (NovaVPN-android-1.0.2.apk)
 
-## What it does
+- Version 1.0.2 (versionCode 3), 37.8 MB, signed with the test key CN=Nova VPN Test.
+- Includes the fixes from 1.0.1: the server list loads as soon as you open the app, the fastest server is picked for you, one tap connects, and a failed server is skipped automatically.
+- Android 7.0 or newer (arm64-v8a and armeabi-v7a).
+- Because the APK is test-signed, Android may show an "unknown developer" warning. Allow "Install unknown apps" once, then install.
 
-- 100% free. No account, no signup, no ads.
-- One big button, one clean window.
-- Uses free volunteer servers (VPN Gate and VPNBook).
-- Sorts working servers fastest first, and hides dead ones.
-- Donate buttons open https://paypal.me/novavpn ($3, $5, $10, $25 or Other).
-- Android: same look, same icon, country and server list with ping, and a Limits screen.
+## Windows (NovaVPN-windows.zip)
 
-## Limits
+- New aurora window, eclipse dial, restyled country and server pickers, new support buttons. Same one-click connect and the same free VPN Gate and VPNBook server list.
+- Unzip, then run VPN.exe. It needs OpenVPN installed on your PC (the app can install it for you).
+- Windows 10 or 11, Administrator rights.
 
-- Free volunteer servers are shared with other people.
-- Countries can change (usually 11 to 13 are working).
-- Speed varies. There is no streaming promise.
-- Not for banking.
+## Demo videos
 
-## Support
+- NovaVPN-demo-tour.mp4: the new look, the dial, the pickers and the support buttons.
+- NovaVPN-demo-connect.mp4: tap the dial, the droplet ring turns, tap again to cancel.
+- NovaVPN-demo-support-paypal.mp4: tap $5, PayPal opens with the amount ready.
 
-Nova VPN stays free with your help. Pick $3, $5, $10, $25 or Other in the app, or open https://paypal.me/novavpn
-
-Released Dec 24, 2026.
+Website: https://saltbox-studio.github.io/nova-vpn/
+Source: https://github.com/saltbox-studio/nova-vpn
+Support: https://paypal.me/novavpn
