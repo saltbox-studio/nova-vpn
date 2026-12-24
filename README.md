@@ -1,11 +1,16 @@
 # Nova VPN - free VPN for Android and Windows. No signup, no account, open source.
 
-**Website and downloads:** https://saltbox-studio.github.io/nova-vpn/
-**Support the project:** https://paypal.me/novavpn
+**Free, open source VPN for Windows and Android. No account. No signup. No ads.**
 
-Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. There is no signup, no account, no login and no ads. It is a simple OpenVPN front end for free public [VPN Gate](https://www.vpngate.net/) and [VPNBook](https://www.vpnbook.com/) servers. It has limits (speed, server list and availability depend on those free public servers), and the app says so in its Limits screen.
+[**Download for Android (APK)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-android-1.0.2.apk) · [**Download for Windows (ZIP)**](https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip) · [Website](https://saltbox-studio.github.io/nova-vpn/) · [All releases](https://github.com/saltbox-studio/nova-vpn/releases)
 
 <img src="https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png" width="300" alt="Nova VPN for Windows with the aurora night-sky look and the eclipse connect dial">
+
+Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. There is no signup, no account, no login and no ads. It is a simple OpenVPN front end for free public [VPN Gate](https://www.vpngate.net/) and [VPNBook](https://www.vpnbook.com/) servers.
+
+**Why trust this:** the full source code is open on GitHub (GPLv2, based on ics-openvpn). No account, no signup, no email, no ads. No analytics or tracking code in the apps. The app does not keep a record of the sites you visit. Honest limits: it uses free public VPN Gate and VPNBook servers, so speed and availability change, and the app has a Limits screen that says so.
+
+**Support the project:** https://paypal.me/novavpn
 
 ## Download (v1.0.2, Aurora look)
 
@@ -62,7 +67,7 @@ Yes. Nova VPN is 100% free. There are no ads, no paid plans and no hidden fees. 
 No. There is no account, no signup and no email. Download the app and tap the dial.
 
 **Is my data logged?**
-No. Nova VPN has no account and no analytics, and does not keep a log of what you do. It uses free volunteer servers, so do not use it for banking.
+Nova VPN has no account and no analytics. The app does not keep a record of the sites you visit. It connects to free volunteer servers run by other people (VPN Gate and VPNBook), so their own rules apply. Do not use it for banking.
 
 **Which countries can I use?**
 The app shows the free volunteer servers that work right now, usually 11 to 13 countries. Pick a country, or keep the fastest one.

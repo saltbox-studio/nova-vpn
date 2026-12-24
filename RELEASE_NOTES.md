@@ -2,6 +2,16 @@
 
 Released Dec 24, 2026
 
+**Nova VPN is a 100% free, open source VPN app for Windows and Android. No account. No signup. No ads.**
+
+- **Android:** [NovaVPN-android-1.0.2.apk](https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk) (37.8 MB, Android 7.0 or newer)
+- **Windows:** [NovaVPN-windows.zip](https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-windows.zip) (408 KB, unzip and run VPN.exe; needs OpenVPN, the app can install it)
+- **Website:** https://saltbox-studio.github.io/nova-vpn/
+
+![Nova VPN app with the aurora look](https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png)
+
+**Why trust this:** the full source code is open on GitHub (GPLv2, based on ics-openvpn). No account, no signup, no email, no ads. No analytics or tracking code in the apps. The app does not keep a record of the sites you visit. It uses free public VPN Gate and VPNBook servers, so it has honest limits.
+
 ## New look (Windows and Android)
 
 - Aurora night sky: deep indigo, violet and teal, with soft glowing light ribbons and small stars that drift slowly.
