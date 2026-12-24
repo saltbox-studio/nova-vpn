@@ -1,5 +1,7 @@
 # Nova VPN - free VPN for Android and Windows. No signup, no account, open source.
 
+[![Listed on Open Source Alternative](https://opensourcealternative.dev/badges/listed.svg)](https://opensourcealternative.dev/)
+
 **Free, open source VPN for Windows and Android. No account. No signup. No ads.**
 
 [**Download site**](https://saltbox-studio.github.io/nova-vpn/) · [**Windows release v1.0.2**](https://github.com/saltbox-studio/nova-vpn/releases/tag/v1.0.2) · [**Android APK**](https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk) · [**Video proof (Shorts)**](https://youtube.com/shorts/eu3Z2_UrjhA) · [**Donate**](https://paypal.me/novavpn)
