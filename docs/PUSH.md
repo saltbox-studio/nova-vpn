@@ -453,9 +453,110 @@ Zhi chi: https://paypal.me/novavpn
 
 ---
 
+# Video upload pack: new v2 cut, and descriptions for every Nova VPN video (past and present)
+
+## Status (Dec 24, 2026)
+
+- New v2 videos are live on the site: `https://saltbox-studio.github.io/nova-vpn/media.html`.
+  - New landscape (30 s): https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-landscape.mp4
+  - New Short 01 (23 s): https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-01.mp4
+  - New Short 02 (22 s): https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-02.mp4
+  - New Short 03 (23 s): https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-03.mp4
+- **Not uploaded to YouTube yet.** The signed-in Kestrel Media browser profile was in the temp folder and was deleted by the system temp cleanup. A sign-in to the Kestrel Media channel is needed again. Do not use any Vespera Studio files or profiles.
+- **Old Shorts descriptions are not updated yet.** They need the same YouTube Studio sign-in. When signed in, update the description on every Nova VPN video (Shorts tab and Videos tab) with the standard block below.
+- Do not create new accounts. Do not buy views. Do not break YouTube rules.
+
+## Standard description block for every Nova VPN video (use now and on all old videos)
+
+Copy this exact block into every Nova VPN video description, past and present:
+
+```
+Nova VPN is a 100% free, open source VPN app for Windows and Android. No account. No signup. No email. No ads. It connects to free public VPN Gate and VPNBook volunteer servers. Speed changes. Not for banking.
+
+Download: https://saltbox-studio.github.io/nova-vpn
+Windows release: https://github.com/saltbox-studio/nova-vpn/releases/tag/v1.0.2
+Android APK: https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk
+Video proof: https://youtube.com/shorts/eu3Z2_UrjhA , https://youtube.com/shorts/t3B_chGagNk , https://youtube.com/shorts/Fhkf8KgYz5o
+Support it: https://paypal.me/novavpn
+
+#NovaVPN #VPN #Privacy #OpenSource #Windows #Android #Shorts
+```
+
+For a landscape video, swap only the hashtag line to:
+`#NovaVPN #VPN #Privacy #OpenSource #Windows #Android`
+
+## New video titles and first lines (for upload)
+
+1. `nova-ad-v2-vertical-01.mp4` (1080x1920, 22.8 s, 10.0 MB)
+   - Title: `Free VPN. No signup. No email. #Shorts`
+   - First line: `Free VPN. No signup. No email. One tap connects to the fastest free server.`
+2. `nova-ad-v2-vertical-02.mp4` (1080x1920, 22.0 s, 5.32 MB)
+   - Title: `Just open it. Tap the dial. #Shorts`
+   - First line: `Just open it. Tap the dial. That is how Nova VPN connects.`
+3. `nova-ad-v2-vertical-03.mp4` (1080x1920, 22.6 s, 5.69 MB)
+   - Title: `Windows and Android. Free. Open source. #Shorts`
+   - First line: `Windows and Android. Free. Open source. Download, tap the dial, connected.`
+4. `nova-ad-v2-landscape.mp4` (1920x1080, 30.0 s, 7.37 MB)
+   - Title: `Nova VPN in 30 seconds: free VPN, no account, open source`
+   - First line: `Your WiFi is not private. Nova VPN is free and open source for Windows and Android.`
+
+Then add the standard description block below the first line. Mark all four as **Not made for kids**. Use **Public** visibility. Use the matching poster JPG in `D:/NovaVPN/ads/` as the thumbnail if Studio asks.
+
+## Steps for Adrian to finish the uploads and old-video edits
+
+1. Sign in to YouTube Studio as **Kestrel Media** in your own browser.
+2. Upload the four files from `D:\NovaVPN\ads\` (or `D:\NovaVPN\nova-vpn-repo\docs\assets\videos\ads\`). Paste the title and first line above, then the standard description block.
+3. Open **Content > Shorts** and **Content > Videos**. For every video about Nova VPN (the three live Shorts `eu3Z2_UrjhA`, `t3B_chGagNk`, `Fhkf8KgYz5o` and any older VPN video), open Details, replace the description with the standard block, add the hashtags, and click Save.
+4. Send the four new public URLs to have them added to the site, README and media page.
+
+---
+
+# Worldwide push results (updated Dec 24, 2026)
+
+## Directory submissions
+
+| Site | Result | Notes |
+| --- | --- | --- |
+| Verwick | Submitted, pending review | Form accepted; no account needed. |
+| The Web Is Free | Submitted, pending review | Form accepted. |
+| Softoto | Submitted, pending review | Form accepted. |
+| Freewares.org | Submitted, pending review | Form accepted; email sent to editor. |
+| VPNRank.io | Submitted, pending review | Form accepted. |
+| ProxyAxis | Submitted, pending review | Form accepted. |
+| Open Source Alternative | Pending review | Submission id `OSA-63WJTBMX`. |
+| Launching Next | Pending review | Submission id 212553: https://www.launchingnext.com/thanks/?i=212553 |
+| Pressbox | Awaiting email confirmation | Form passed check; verify email sent to adrianjp.581@gmail.com. Adrian must click the link, then Publish. |
+
+Count: 9 directory submissions made. 8 are pending review. 1 needs Adrian to click the Pressbox email link. 0 accepted or live yet (no confirmation seen).
+
+## GitHub awesome-list PRs
+
+- 7 open PRs in total: 4 earlier + 3 new (`Axorax/awesome-free-apps#812`, `pcqpcq/open-source-android-apps#687`, `pronzzz/awesome-android-foss#21`).
+- None merged yet.
+
+## YouTube and social
+
+- Live: 3 public Shorts from the earlier cut (`eu3Z2_UrjhA`, `t3B_chGagNk`, `Fhkf8KgYz5o`).
+- New v2 cut: 4 files ready and hosted on the site; 0 uploaded to YouTube. Blocked by lost Kestrel Media sign-in.
+- Old Shorts descriptions: not updated yet. Blocked by the same sign-in.
+- TikTok and Instagram: not posted. No signed-in session.
+- Reddit, Hacker News and forums: not posted. No signed-in account; texts are ready above.
+
+## Top links to use
+
+1. Site: https://saltbox-studio.github.io/nova-vpn
+2. Windows release: https://github.com/saltbox-studio/nova-vpn/releases/tag/v1.0.2
+3. Android APK: https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk
+4. Live Shorts: https://youtube.com/shorts/eu3Z2_UrjhA , https://youtube.com/shorts/t3B_chGagNk , https://youtube.com/shorts/Fhkf8KgYz5o
+5. Donate: https://paypal.me/novavpn
+6. Media page: https://saltbox-studio.github.io/nova-vpn/media.html
+
+---
+
 # Live posts count (updated after the push)
 
 - 7 open GitHub PRs: 4 earlier + 3 new (Axorax/awesome-free-apps#812, pcqpcq/open-source-android-apps#687, pronzzz/awesome-android-foss#21).
-- 1 pending directory form from earlier: Launching Next #212553.
-- 3 public YouTube Shorts (from the previous job): eu3Z2_UrjhA, t3B_chGagNk, Fhkf8KgYz5o.
-- New site forms and live media page are recorded in the final report and in `docs/PUSH.md` after each submit.
+- 9 directory submissions: 8 pending review (Verwick, The Web Is Free, Softoto, Freewares.org, VPNRank.io, ProxyAxis, Open Source Alternative `OSA-63WJTBMX`, Launching Next #212553) and 1 awaiting email confirmation (Pressbox).
+- 3 public YouTube Shorts from the earlier cut: eu3Z2_UrjhA, t3B_chGagNk, Fhkf8KgYz5o.
+- 4 new v2 ad videos on the site (not yet on YouTube).
+- Old-video description update and new uploads need a fresh Kestrel Media sign-in from Adrian.

@@ -6,17 +6,19 @@
 
 [**Download site**](https://saltbox-studio.github.io/nova-vpn/) · [**Windows release v1.0.2**](https://github.com/saltbox-studio/nova-vpn/releases/tag/v1.0.2) · [**Android APK**](https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.2/NovaVPN-android-1.0.2.apk) · [**Video proof (Shorts)**](https://youtube.com/shorts/eu3Z2_UrjhA) · [**Donate**](https://paypal.me/novavpn)
 
-[![Watch the 30-second Nova VPN ad](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4)
+[![Watch the 30-second Nova VPN ad (new v2 cut)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-landscape-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-landscape.mp4)
 
-[**Watch the 30-second ad (MP4)**](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4) · [**Media page: all 4 ads, captions and links**](https://saltbox-studio.github.io/nova-vpn/media.html) · [**Post pack in 19 languages**](docs/PUSH.md)
+[**Watch the 30-second ad (new v2 MP4)**](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-landscape.mp4) · [**Media page: new and earlier ads, captions and links**](https://saltbox-studio.github.io/nova-vpn/media.html) · [**Post pack in 19 languages**](docs/PUSH.md)
 
-### Shorts
+### New Shorts (v2)
 
-| Short 01 (20 s) | Short 02 (18 s) | Short 03 (22 s) |
+| New Short 01 (23 s) | New Short 02 (22 s) | New Short 03 (23 s) |
 | --- | --- | --- |
-| [![Short 01: Your WiFi is not private](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01-poster.jpg)](https://youtube.com/shorts/eu3Z2_UrjhA) | [![Short 02: Free VPN. No signup. No email](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02-poster.jpg)](https://youtube.com/shorts/t3B_chGagNk) | [![Short 03: Windows and Android. Free. Open source](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03-poster.jpg)](https://youtube.com/shorts/Fhkf8KgYz5o) |
+| [![New Short 01: Free VPN. No signup. No email](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-01-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-01.mp4) | [![New Short 02: Just open it. Tap the dial](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-02-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-02.mp4) | [![New Short 03: Windows and Android. Free. Open source](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-03-poster.jpg)](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-03.mp4) |
 
-Watch on YouTube Shorts: [Short 01](https://youtube.com/shorts/eu3Z2_UrjhA) · [Short 02](https://youtube.com/shorts/t3B_chGagNk) · [Short 03](https://youtube.com/shorts/Fhkf8KgYz5o). Direct MP4s: [01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4).
+Direct MP4s (new cut): [01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-01.mp4) · [02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-02.mp4) · [03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-03.mp4). New cut on YouTube: upload pending, captions are ready in [docs/PUSH.md](docs/PUSH.md).
+
+Earlier Shorts on YouTube: [Short 01](https://youtube.com/shorts/eu3Z2_UrjhA) · [Short 02](https://youtube.com/shorts/t3B_chGagNk) · [Short 03](https://youtube.com/shorts/Fhkf8KgYz5o). Earlier MP4s: [01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4).
 
 <img src="https://saltbox-studio.github.io/nova-vpn/assets/screenshot.png" width="300" alt="Nova VPN for Windows with the aurora night-sky look and the eclipse connect dial">
 
@@ -43,7 +45,8 @@ Nova VPN is a 100% free, open source VPN app for **Android** and **Windows**. Th
 - Unzip the file, then run `VPN.exe`. Click Yes on the Windows question (Administrator rights).
 - It needs OpenVPN installed on your PC. The app can install it for you.
 - Demo videos: [tour](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-tour.mp4), [connect and cancel](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-connect.mp4), [support on PayPal](https://saltbox-studio.github.io/nova-vpn/assets/videos/NovaVPN-demo-support-paypal.mp4)
-- Ad videos: [30-second landscape](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4), [vertical 01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [vertical 02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [vertical 03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4)
+- Ad videos (new v2 cut): [30-second landscape](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-landscape.mp4), [vertical 01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-01.mp4), [vertical 02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-02.mp4), [vertical 03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-v2-vertical-03.mp4)
+- Earlier ad videos (v1): [30-second landscape](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-landscape.mp4), [vertical 01](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-01.mp4), [vertical 02](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-02.mp4), [vertical 03](https://saltbox-studio.github.io/nova-vpn/assets/videos/ads/nova-ad-vertical-03.mp4)
 
 ## What is inside
 
