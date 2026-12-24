@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nova VPN - 100% free. No account. No signup.</title>
-<meta name="description" content="Nova VPN for Windows. 100% free. No account. No signup. Download free, or support the maker on PayPal.">
+<meta name="description" content="Nova VPN for Android and Windows. 100% free. No account. No signup. Download free, or support the maker on PayPal.">
 <meta name="theme-color" content="#070a1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a1a'/%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23070a1a'%3EN%3C/text%3E%3C/svg%3E">
 <style>
@@ -127,6 +127,14 @@
   }
   .btn-primary:hover { filter: brightness(1.06); box-shadow: 0 20px 48px rgba(76, 201, 240, 0.42); }
   .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn-ghost {
+    color: #eaf6ff;
+    border: 1px solid rgba(130, 150, 255, 0.4);
+    background: rgba(15, 21, 46, 0.65);
+  }
+  .btn-ghost:hover { border-color: rgba(245, 194, 107, 0.6); }
+  .plat { margin: 26px 0 10px; font-size: 18px; font-weight: 600; }
+  .plat:first-of-type { margin-top: 6px; }
   .small { color: var(--muted); font-size: 13px; margin-top: 12px; }
 
   .donate-line {
@@ -313,22 +321,26 @@
   <main id="top">
     <section class="hero">
       <div>
-        <div class="badge"><span class="dot"></span> Free for Windows</div>
+        <div class="badge"><span class="dot"></span> Free for Android and Windows</div>
         <h1>
           <span class="line">Nova VPN.</span>
           <span class="line grad">100% free.</span>
           <span class="line">No account.</span>
           <span class="line">No signup.</span>
         </h1>
-        <p class="what">A clean one-button VPN for Windows. Pick a country, click connect, you are set. Made by one indie studio.</p>
+        <p class="what">A clean one-button VPN for Android and Windows. Pick a country, click connect, you are set. Made by one indie studio.</p>
 
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://github.com/saltbox-studio/nova-vpn/releases/latest/download/NovaVPN-windows.zip">
+          <a class="btn btn-primary" href="https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.0/NovaVPN-android-1.0.0.apk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download for Android (APK)
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/saltbox-studio/nova-vpn/releases/download/v1.0.0/NovaVPN-windows.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>
             Download for Windows
           </a>
         </div>
-        <div class="small">Windows 10 or 11 &middot; Needs OpenVPN (the app can install it for you)</div>
+        <div class="small">Version 1.0.0 &middot; Released Dec 24, 2026<br>Android 7.0 or newer &middot; APK &middot; 37.8 MB (test-signed)<br>Windows 10 or 11 &middot; ZIP &middot; 393 KB &middot; Needs OpenVPN (the app can install it for you)</div>
 
         <p class="donate-line">Nova VPN is 100% free with no signup and no account. If it helps you, please consider supporting it with a donation. That is the most effective way to keep it free for everyone.</p>
         <div class="amounts">
@@ -340,8 +352,8 @@
         </div>
 
         <div class="coming">
-          <span><b>Android app coming soon.</b> Nova VPN for phones is in the works.</span>
-          <span class="pill">Soon</span>
+          <span><b>Now on Android and Windows.</b> Nova VPN v1.0.0 is out for phones and PCs. Free, no account, no signup.</span>
+          <span class="pill">v1.0.0 &middot; Live</span>
         </div>
       </div>
 
@@ -397,7 +409,28 @@
 
     <section class="block" id="install">
       <h2>How to install</h2>
-      <p class="lead">Three quick steps. No signup, no email, no card.</p>
+      <p class="lead">No signup, no email, no card.</p>
+
+      <h3 class="plat">Android (APK)</h3>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Download the APK</h3>
+          <p>Click <b>Download for Android (APK)</b>. Save <code>NovaVPN-android-1.0.0.apk</code> to your phone.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Allow unknown apps</h3>
+          <p>The APK is test-signed, so Android may show an "unknown developer" warning. Allow <b>Install unknown apps</b> for your browser or file manager, then tap install.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Open and connect</h3>
+          <p>Pick a country, tap the big button, and accept Android's VPN permission request.</p>
+        </div>
+      </div>
+
+      <h3 class="plat">Windows (desktop app)</h3>
       <div class="steps">
         <div class="step">
           <div class="num">1</div>
@@ -427,7 +460,7 @@
         </div>
         <div class="limit">
           <b>Countries can change</b>
-          <span>The app shows only the servers that work right now. That is usually 11 to 13 countries. The list refreshes every 5 minutes.</span>
+          <span>The app shows only the servers that work right now. That is usually 11 to 13 countries. The Windows app refreshes every 5 minutes; on Android tap <b>Refresh servers</b>.</span>
         </div>
         <div class="limit">
           <b>Speed varies</b>
@@ -435,15 +468,15 @@
         </div>
         <div class="limit">
           <b>No streaming promise</b>
-          <span>While connected, the app has a Test streaming check. It does not guarantee that a site or streaming service will work.</span>
+          <span>The Windows app has a Test streaming check. It does not guarantee that a site or streaming service will work, on Windows or Android.</span>
         </div>
         <div class="limit">
           <b>Not for banking</b>
           <span>Banks often block VPNs. The app says this on its footer too.</span>
         </div>
         <div class="limit">
-          <b>Needs Windows and OpenVPN</b>
-          <span>Windows 10 or 11, Administrator rights, and the free OpenVPN helper. The app can install OpenVPN for you.</span>
+          <b>Needs Windows or Android</b>
+          <span>On Windows: Windows 10 or 11, Administrator rights, and the free OpenVPN helper (the app can install it for you). On Android: Android 7.0 or newer and the VPN permission.</span>
         </div>
       </div>
     </section>
@@ -458,7 +491,7 @@
         </details>
         <details>
           <summary>Do I need an account?</summary>
-          <p>No. There is no account, no signup and no email. Download, run the app and click connect.</p>
+          <p>No. There is no account, no signup and no email. Download the app for Android or Windows and click connect.</p>
         </details>
         <details>
           <summary>Which countries can I use?</summary>
@@ -468,6 +501,14 @@
           <summary>Is my data logged?</summary>
           <p>No. Nova VPN has no account and no analytics, and does not keep a log of what you do. It uses free volunteer servers, so do not use it for banking.</p>
         </details>
+        <details>
+          <summary>Why does Android warn about the APK?</summary>
+          <p>The Android APK is signed with a test key (CN=Nova VPN Test), not a Play Store key. Android may show an "unknown developer" warning. Allow <b>Install unknown apps</b> for your browser or file manager, then install. The APK is the same free app, with no ads and no tracking.</p>
+        </details>
+        <details>
+          <summary>Does it work on Android and Windows?</summary>
+          <p>Yes. Version 1.0.0 is out for both. The Android app and the Windows app use the same free server list, the same look, and the same PayPal support buttons.</p>
+        </details>
       </div>
     </section>
   </main>
@@ -476,8 +517,9 @@
     <div class="foot-row">
       <div class="foot-meta">
         <span>Nova VPN v1.0.0</span>
-        <span>NovaVPN-windows.zip &middot; 393 KB</span>
-        <span>Released Dec 23, 2026</span>
+        <span>Android APK &middot; 37.8 MB</span>
+        <span>Windows ZIP &middot; 393 KB</span>
+        <span>Released Dec 24, 2026</span>
       </div>
       <div class="foot-links">
         <a href="https://github.com/saltbox-studio/nova-vpn" target="_blank" rel="noopener">GitHub</a>
